@@ -1,7 +1,7 @@
 var lightbox = GLightbox();
 
 // Адрес Cloudflare Worker, который пересылает заявки в Telegram (см. worker/).
-var FORM_URL = 'https://kastoprav-form.WORKERS_SUBDOMAIN.workers.dev';
+var FORM_URL = 'https://kastoprav-form.kastoprav.workers.dev';
 
 function sendForm(data, onSuccess, onError) {
     fetch(FORM_URL, {
