@@ -30,16 +30,19 @@ header a {
 @font-face {
     font-family: Lora-Regular;
     src: url(../fonts/Lora-Regular.ttf);
+    font-display: swap;
 }
 
 @font-face {
     font-family: Lora-Medium;
     src: url(../fonts/Lora-Medium.ttf);
+    font-display: swap;
 }
 
 @font-face {
     font-family: Lora-Bold;
     src: url(../fonts/Lora-Bold.ttf);
+    font-display: swap;
 }
 
 * {
@@ -48,7 +51,7 @@ header a {
 
 .preview {
     height: 650px;
-    background-image: url("../img/preview.png");
+    background-image: url("../img/preview.webp");
     background-repeat: no-repeat;
     background-position: center;
     margin-bottom: 130px;
@@ -110,7 +113,7 @@ nav {
     width: 1675px;
 }
 
-h1 {
+h1, .section-title {
     text-align: center;
 }
 
@@ -182,13 +185,13 @@ section {
     margin: auto;
 }
 
-.order-a-callback-wrapper h1 {
+.order-a-callback-wrapper .section-title {
     margin-bottom: 0;
     padding-left: 40px;
     padding-right: 40px;
 }
 
-#messengers h1 {
+#messengers .section-title {
     color: white;
     background: linear-gradient(90deg, rgba(2, 0, 36, 0) 0%, rgba(0, 0, 0, 1) 6%, rgba(0, 0, 0, 1) 94%, rgba(0, 0, 0, 0) 100%) no-repeat center;
     padding: 10px;
@@ -196,7 +199,7 @@ section {
     margin: auto;
 }
 
-#call h1 {
+#call .section-title {
     color: white;
     background: linear-gradient(90deg, rgba(2, 0, 36, 0) 0%, rgba(0, 0, 0, 1) 6%, rgba(0, 0, 0, 1) 94%, rgba(0, 0, 0, 0) 100%) no-repeat center;
     padding: 10px;
@@ -262,8 +265,13 @@ figure {
     margin-bottom: 0;
 }
 
-h1 {
+h1, .section-title {
     margin-top: 0;
+}
+
+.section-title {
+    font-size: 2em;
+    margin-bottom: 0.67em;
 }
 
 .preview-offers {
@@ -838,7 +846,7 @@ h1 {
 }
 
 @media screen and (max-width: 450px) {
-    #messengers h1 {
+    #messengers .section-title {
         width: unset;
         background-color: black;
         margin: 0;
@@ -866,7 +874,7 @@ h1 {
     #call p {
         font-size: 26px;
     }
-    #call h1 {
+    #call .section-title {
         background-color: black;
         margin: 0;
         width: auto;
@@ -969,7 +977,7 @@ h1 {
     padding-left: 5px;
     padding-right: 5px;
     width: auto;
-    background-image: url("../img/preview.png");
+    background-image: url("../img/preview.webp");
     background-repeat: no-repeat;
     background-position: top center;
 }
@@ -1032,4 +1040,75 @@ h1 {
 .preview-header {
     margin-left: -5px;
     margin-right: -5px;
+}
+
+.map-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 960px;
+    margin: 0 auto 30px;
+    padding: 0 20px;
+}
+
+.map-card {
+    --brand: #0e0202;
+    box-sizing: border-box;
+    flex: 1 1 270px;
+    max-width: 340px;
+    padding: 20px;
+    border: 3px solid var(--brand);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.map-card-2gis { --brand: #187a1d; }
+.map-card-yandex { --brand: #d3290f; }
+.map-card-google { --brand: #1a67d2; }
+
+.map-card-badge {
+    display: block;
+    width: 50px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background-color: var(--brand);
+    color: white;
+    font-family: Lora-Bold, serif;
+    font-size: 26px;
+    line-height: 50px;
+}
+
+.map-card h3 {
+    margin: 10px 0 5px;
+    font-size: 22px;
+}
+
+.map-card p {
+    margin: 0 0 15px;
+}
+
+.map-card-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.map-card-buttons a {
+    flex: 1;
+    padding: 10px 5px;
+    border: 2px solid var(--brand);
+    border-radius: 12px;
+    color: var(--brand);
+    font-family: Lora-Bold, serif;
+    text-decoration: none;
+}
+
+.map-card-buttons .map-card-open {
+    background-color: var(--brand);
+    color: white;
+}
+
+.map-card-buttons a:hover,
+.map-card-buttons a:focus-visible {
+    text-decoration: underline;
 }
