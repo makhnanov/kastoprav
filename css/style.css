@@ -134,6 +134,10 @@ footer {
     width: 100%;
 }
 
+.copyright {
+    white-space: nowrap;
+}
+
 .action-icons a:not(:last-child) {
     margin-right: 8px;
 }
@@ -788,7 +792,10 @@ h1, .section-title {
     footer {
         height: unset;
     }
-    .copyright {
+    .footer .copyright {
+        width: auto;
+        min-width: 0;
+        font-size: min(16px, 3.8vw);
         padding-top: 20px;
         margin-bottom: 20px;
     }
@@ -866,10 +873,6 @@ h1, .section-title {
     }
 }
 
-.smallest-copyright {
-    display: none !important;
-}
-
 @media screen and (max-width: 350px) {
     #call p {
         font-size: 26px;
@@ -878,9 +881,6 @@ h1, .section-title {
         background-color: black;
         margin: 0;
         width: auto;
-    }
-    .smallest-copyright {
-        display: inline !important;
     }
     .copyright {
         text-align: center !important;
