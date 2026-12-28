@@ -51,7 +51,7 @@ header a {
 
 .preview {
     height: 650px;
-    background-image: url("../img/preview.webp");
+    background-image: url("../img/preview.webp?v=2");
     background-repeat: no-repeat;
     background-position: center;
     margin-bottom: 130px;
@@ -977,7 +977,7 @@ h1, .section-title {
     padding-left: 5px;
     padding-right: 5px;
     width: auto;
-    background-image: url("../img/preview.webp");
+    background-image: url("../img/preview.webp?v=2");
     background-repeat: no-repeat;
     background-position: top center;
 }
